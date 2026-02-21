@@ -1,5 +1,10 @@
 {
-  "name": "vaishnu",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "mongoose": "^9.2.1"
+  },
+  "name": "saluu",
   "version": "1.0.0",
   "main": "server.js",
   "scripts": {
@@ -9,11 +14,5 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "description": "",
-  "dependencies": {
-    "cors": "^2.8.6",
-    "dotenv": "^17.3.1",
-    "express": "^5.2.1",
-    "mysql2": "^3.17.4"
-  }
+  "description": ""
 }
